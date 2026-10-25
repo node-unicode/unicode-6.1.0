@@ -1,3 +1,3 @@
-import { gunzipSync } from 'node:zlib';
+import { brotliDecompressSync } from 'node:zlib';
 
-export default JSON.parse(gunzipSync(Buffer.from('H4sIAAAAAAAAE23P3U7DMAwF4Fexeg3SugXWcudmbmvVSSbH3VTQngTx7qg/AzRxk5vv5Nj+LFxZFW8fhaBxBI9nNhQQMiOFrsfi9lS4sv6N5IDyGDjsazcnBowRT3hXEVn56Mq1IN2pTdCmuOHhH8Rpw+MDatqgfgBZwO3cco9xQ4YRAuoAzYDPkPvUQccQugTaTbhMr9xxP8evxKTZFHMGEuGzsYd2jN54XbPeV0tvYK+QIowZ8hSaJBvWP3jC3P8xt6ur5fqJIU8i2AgBGynO1ct+c+z1ZVv8rJQp2qpt0jA/cCE19iig3PUG156NQCga+1FQoVH0A9ncVJbVNrGZ3jEaR4Iw5uX3uha01idFyIOwpgi+1xQQLpg5F7evb2fWGAIUAgAA', 'base64')));
+export default JSON.parse(brotliDecompressSync(Buffer.from('HxMCAJwFdiwPU95o8Kx71JddOns2pzStxL3LcFqqpAgfoJ/0X+uWupDsjd+qiubOKZa+6c/9+Yoan9FCLS3S1jhrS7LdiIfR/zs3GbW+BgUT8jhD3LgRKv3bRolZFlX2GGZuLjRgLM/mhq60hZnNBTOcKF9Vk0ki3PCyLj8020INx8uXXniTz5ACVqp4pXPBBNF81m8clMsnTaE9nWK+YADEjL8eC0dWIJNYVT4l46PHIhg4pIUjI8iNnjR4qjIwT0/kmhmrhbC+dNZU0ZVJigMlzlGEeqOTH6lBkl4e+6LKxCqJtyrpt/ld2UrGowjqgXFzNRqgV9vz/cFKjB22KVM7T1ctD1DeKuFGY4Vv0BfANJs=', 'base64')));
